@@ -197,7 +197,8 @@
 <body>
 
     <nav>
-        <div class="logo">🚀 Learn<span>Jupyter</span></div>
+        <div class="logo">🚀 Learn<span>Jupyter</span>Basics
+        </div>
         <div class="nav-links">
             <a href="#curriculum">Curriculum</a>
             <a href="#about">About</a>
